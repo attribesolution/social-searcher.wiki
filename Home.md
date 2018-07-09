@@ -3,8 +3,8 @@ Welcome to Social Searcher...
 ## Overview(what we actually trying to do)
 
 Social Searcher is a web based product that focus on fetching Facebook, Instagram, Twitter, 
-YouTube and Google data. This is the first search engine that provides search results on the basis of recency.
-Moreover, the search results are also more relevant and provides location base search priority location based.
+YouTube and Google data. This search engine provides search results on the basis of recency.
+Moreover, the search results are also more relevant and provides location based search priority.
 
 
 ## Tools (or programming languages) to be use:
