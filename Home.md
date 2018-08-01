@@ -1,4 +1,4 @@
-![none]( https://github.com/attribesolution/social-searcher/blob/master/wiki/social_searcher_logo.png?raw=true ) 
+![none](https://github.com/attribesolution/social-searcher/blob/master/wiki/github_wiki_banner.jpg?raw=true)
 
 Welcome to Social Searcher...
 
