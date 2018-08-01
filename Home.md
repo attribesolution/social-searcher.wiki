@@ -1,16 +1,23 @@
-Welcome to Social Searcher...
+Welcome to Social Searcher...     
 
-## Overview(what we actually trying to do)
+## Overview
 
-Social Searcher is a web based product that focus on fetching Facebook, Instagram, Twitter, 
-YouTube and Google data. This search engine provides search results on the basis of recency.
-Moreover, the search results are also more relevant and provides location based search priority.
+**Social Searcher** is a web based application which allows users to search for recent trends and stories. Using the data from various social media platforms, the application will build a story for a search query provided by the user.
+
+Another side application is the **"API Tester Tool"** that allows you to fetch real time data from various social media platforms such as Twitter, YouTube e.t.c.
+
+## Purpose
+
+The purpose of this tool is to enable developers and researchers to compare real time data from different social media platforms, against a single query. This gives insight to the various trends around social media and also helps with the development of the _"social searcher"_ by identifying potential algorithms.
 
 
-## Tools (or programming languages) to be use:
+## Development Tools:
+
+**Front-End**
+* HTML/CSS
+* ejs (npm module)
 
 * Nodejs
-* Visual studio Code
 * MongoDb (NoSql)
 
 Note: More tools could be added as per teams requirements
