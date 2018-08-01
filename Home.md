@@ -1,4 +1,4 @@
-Welcome to Social Searcher...     
+Welcome to Social Searcher...  ![none]( social-searcher/wiki/social_searcher_logo.png )   
 
 ## Overview
 
