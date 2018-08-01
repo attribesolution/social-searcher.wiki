@@ -21,6 +21,8 @@ Note: More tools could be added as per teams requirements
 * Vimeo
 * Flickr
 * Tumblr
+* Google+
+* Google Trends
 * Facebook
 * Instagram
 
