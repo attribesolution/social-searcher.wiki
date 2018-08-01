@@ -1,8 +1,6 @@
-## Github Workflow:
+## Development Methodology:
 
-Our repository is named as social-searcher at github (link: https://github.com/attribesolution/social-searcher)
-
-
+The [Scrum](https://www.scrumguides.org/) methodology is used in development of this project.
 
 ## Working Criteria:
 
