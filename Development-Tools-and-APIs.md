@@ -2,12 +2,6 @@ Ahan!! So finally you are curious to know what tools did we actually used to cre
 
 ## Development Tools
 
-**Front-End**
-
-* HTML/CSS
-* ejs (npm module)
-* (Possible shift to _React_ in the future)
-
 **Back-End**
 * Typescript
 
@@ -22,7 +16,6 @@ Ahan!! So finally you are curious to know what tools did we actually used to cre
 * Flickr
 * Tumblr
 * Google+
-* Google Trends (no options at front end)
 
 ### Note: More API's could be added upon project requirements
 
@@ -30,6 +23,7 @@ Ahan!! So finally you are curious to know what tools did we actually used to cre
 
 * Facebook
 * Instagram
+* Google Trends
 
 ## Future Tools:
 
