@@ -9,8 +9,7 @@ Ahan!! So finally you are curious to know what tools did we actually used to cre
 * (Possible shift to _React_ in the future)
 
 **Back-End**
-
-* Nodejs
+* Typescript
 
 ### Note: More tools could be added as per teams requirements
 
