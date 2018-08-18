@@ -1,3 +1,5 @@
+Ahan!! So finally you are curious to know what tools did we actually used to create The Great Social Searcher?? Lets not try your patience
+
 ## Development Tools
 
 **Front-End**
@@ -9,7 +11,6 @@
 **Back-End**
 
 * Nodejs
-* MongoDb (NoSql)
 
 Note: More tools could be added as per teams requirements
 
@@ -22,8 +23,15 @@ Note: More tools could be added as per teams requirements
 * Flickr
 * Tumblr
 * Google+
-* Google Trends
+* Google Trends (no options at front end)
+
+### Note: More API's could be added upon project requirements
+
+## Future API's:
+
 * Facebook
 * Instagram
 
-Note: More API's could be added upon project requirements
+## Future Tools:
+
+* Database (Mongodb)
