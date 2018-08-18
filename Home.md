@@ -5,4 +5,4 @@ Welcome to Social Searcher. Are you eager to analyze and keep pace with on going
 Social Searcher is a place where you can get few API's data, that includes YouTube, Twitter, Dailymotion, Vimeo, Flickr, Tumblr and Googleplus , at one place. There is no more need to visit individual platform in order to get their API data.
 
 ## Well!! That's just a beginning. How about exploring real us??
-You can really achieve much more from API's real time data. "What?? Are you kidding me??"... Is that your expressions? Then don't worry let explore future us --> https://github.com/attribesolution/social-searcher/wiki/Our-Future
+You can really achieve much more from API's real time data. "What?? Are you kidding me??"... Is that your expressions? Then don't worry let explore future us --> wiki/Our-Future
