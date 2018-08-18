@@ -8,7 +8,7 @@ Are you new to noejs?? No problem... Never mind... Everything in this world have
 
 * Then install extension 'terminal' in editor by going to View->Extension
 
-* Install npm
+* After cloning our repository from github, enter command "install npm" in terminal. Mean while you should be at social searcher directory. This will install a foler of node_modules in your directory. Node_modules needed for any project are specified at package.json file.
 
 * Make a folder with any name through text editor, visual studio code. Folders and file are made or accessed 
 via left side bar at visual studio or atom editor (recommendation: use name of project as folder name)
