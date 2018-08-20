@@ -9,7 +9,7 @@ Are you new to nodejs and typescript?? No problem... Never mind... Everything in
 
 * Similarly you need to install few other extensions in your code editor in order to maintain your code. List of these extension could be fetched from below link
 
-* * [Link to list of extensions](https://github.com/attribesolution/social-searcher/wiki/Extensions)
+   * [Link to list of extensions](https://github.com/attribesolution/social-searcher/wiki/Extensions)
 
 * Make sure you have nodejs and npm installed in your computer. You can simply check this by typing command "node --version" and "npm --version". If nodejs and npm is not installed in your computer then visit following download link or other link for installation guide:
 
