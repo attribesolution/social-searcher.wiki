@@ -60,3 +60,5 @@ JSON body
 }
 
 ```
+
+**Note:** Based on the result of the SMP, if it has embed tags or any extra parametes they will show up in the embed or extras tag.
