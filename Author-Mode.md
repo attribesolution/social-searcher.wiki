@@ -4,16 +4,21 @@ The query and response body format is same as the original API for that social m
 ## Querying in Author Mode
 
 **The HTTP post link is:**
-
-localhost:(port)/search
-
+```
+localhost:<portno>/search      //Default portno is 4000
+```
 **The POST body format is:**
 
 JSON body
+```
 {
-   "smpList": [ { "name":"", "params":{ ... } },
-                 { ... }  ]
+   "smpList": [
+      { "name":"", "params":{ ... } },
+      { "name":"", "params":{ ... } },
+      { ... }
+  ]
 }
+```
 
 **Description:**
 
@@ -26,28 +31,27 @@ JSON body
           Please refer to its documentation for their body format.
 
 Sample Query:
-
+```
 {
-	"smpList": [ 
-		
-		{
-			"name": "youtube",
-			"params":{
-				"part": "id, snippet",
-			        "query":"imran khan"
-			        }
-		},
-
-		{
-			"name": "twitter",
-			"params":{
-				 "q": "Imran khan"
-			         }
-		},
-	
-		{
-			"name": "flickr",
-			"params": {
-			    "text":"imran khan"
-			}
+   "smpList": [ 	
+      {
+         "name": "youtube",
+         "params":{
+            "part": "id, snippet",
+            "query":"imran khan"
+         }
+      },
+      {
+         "name": "twitter",
+         "params":{
+            "q": "Imran khan"
+         }
+      },
+      {
+         "name": "flickr",
+         "params": {
+            "text":"imran khan"
+       }
+   ]
 }
+```
