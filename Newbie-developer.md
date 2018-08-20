@@ -13,8 +13,8 @@ Are you new to nodejs and typescript?? No problem... Never mind... Everything in
 
 * Make sure you have nodejs and npm installed in your computer. You can simply check this by typing command "node --version" and "npm --version". If nodejs and npm is not installed in your computer then visit following download link or other link for installation guide:
 
-* * https://nodejs.org/en/download/                             (Download Link)
-* * http://blog.teamtreehouse.com/install-node-js-npm-windows    (Installation guide)
+   * https://nodejs.org/en/download/                             (Download Link)
+   * http://blog.teamtreehouse.com/install-node-js-npm-windows    (Installation guide)
 
 * After cloning our repository from github, enter command "install npm" in terminal. Meanwhile you should be at social searcher directory. This will install a folder of node_modules in your directory. Node_modules needed for any project are specified at "package.json" file.
 
