@@ -12,6 +12,6 @@ Are you new to nodejs and typescript?? No problem... Never mind... Everything in
 * * https://nodejs.org/en/download/                             (Download Link)
 * * http://blog.teamtreehouse.com/install-node-js-npm-windows    (Installation guide)
 
-* After cloning our repository from github, enter command "install npm" in terminal. Mean while you should be at social searcher directory. This will install a folder of node_modules in your directory. Node_modules needed for any project are specified at "package.json" file.
+* After cloning our repository from github, enter command "install npm" in terminal. Meanwhile you should be at social searcher directory. This will install a folder of node_modules in your directory. Node_modules needed for any project are specified at "package.json" file.
 
 * After installing all dependency, you can start working on Social Searcher.
