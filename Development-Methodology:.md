@@ -1,4 +1,3 @@
-## Development Methodology:
 
 The [Scrum](https://www.scrumguides.org/) methodology is used in development of this project.
 
